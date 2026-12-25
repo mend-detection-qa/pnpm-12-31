@@ -1,0 +1,10 @@
+{
+  "name": "@qa/app",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@qa/lib": "workspace:*",
+    "is-odd": "^3.0.1",
+    "is-positive": "3.1.0"
+  }
+}
