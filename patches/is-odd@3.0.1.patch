@@ -1,0 +1,7 @@
+diff --git a/QA-PATCHED.md b/QA-PATCHED.md
+new file mode 100644
+index 0000000..128cb55
+--- /dev/null
++++ b/QA-PATCHED.md
+@@ -0,0 +1 @@
++Patched by qa-detection probe.
