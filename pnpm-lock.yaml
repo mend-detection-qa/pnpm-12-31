@@ -1,0 +1,65 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+patchedDependencies:
+  is-odd@3.0.1:
+    hash: ac77d4f1509e0329f22c156c1b5b01f56cdb857b400e9bdac23b5eed7a175219
+    path: patches/is-odd@3.0.1.patch
+
+importers:
+
+  .:
+    devDependencies:
+      is-positive:
+        specifier: 3.1.0
+        version: 3.1.0
+
+  packages/app:
+    dependencies:
+      '@qa/lib':
+        specifier: workspace:*
+        version: link:../lib
+      is-odd:
+        specifier: ^3.0.1
+        version: 3.0.1(patch_hash=ac77d4f1509e0329f22c156c1b5b01f56cdb857b400e9bdac23b5eed7a175219)
+      is-positive:
+        specifier: 3.1.0
+        version: 3.1.0
+
+  packages/lib:
+    dependencies:
+      '@trpc/server':
+        specifier: 10.45.2
+        version: 10.45.2
+      is-odd:
+        specifier: ^3.0.1
+        version: 3.0.1(patch_hash=ac77d4f1509e0329f22c156c1b5b01f56cdb857b400e9bdac23b5eed7a175219)
+
+packages:
+
+  '@trpc/server@10.45.2':
+    resolution: {integrity: sha512-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==}
+
+  is-number@6.0.0:
+    resolution: {integrity: sha512-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==}
+
+  is-odd@3.0.1:
+    resolution: {integrity: sha512-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==}
+
+  is-positive@3.1.0:
+    resolution: {integrity: sha512-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==}
+
+snapshots:
+
+  '@trpc/server@10.45.2': {}
+
+  is-number@6.0.0: {}
+
+  is-odd@3.0.1(patch_hash=ac77d4f1509e0329f22c156c1b5b01f56cdb857b400e9bdac23b5eed7a175219):
+    dependencies:
+      is-number: 6.0.0
+
+  is-positive@3.1.0: {}
