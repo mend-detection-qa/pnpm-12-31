@@ -1,0 +1,9 @@
+{
+  "name": "@qa/lib",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@trpc/server": "10.45.2",
+    "is-odd": "^3.0.1"
+  }
+}
