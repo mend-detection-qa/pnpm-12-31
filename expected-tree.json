@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "pm": "pnpm",
+  "pm_version_tested": "9.15.2",
+  "source_file": "/opt/qa-detection-agents/output/_call-2abd797c2bcf/pnpm/workspace-fetch-patched-scoped-registry-20261225-013045/pnpm-lock.yaml",
+  "generated_at": "2026-12-25T01:30:45Z",
+  "root": {
+    "name": "qa-patched-scoped-root",
+    "version": "1.0.0",
+    "dependencies": [
+      "is-positive",
+      "@qa/app",
+      "@qa/lib"
+    ]
+  },
+  "packages": {
+    "@qa/app": {
+      "version": "1.0.0",
+      "source": "local",
+      "source_detail": {
+        "workspace": "packages/app"
+      },
+      "group": "main",
+      "dependencies": [
+        "@qa/lib",
+        "is-odd",
+        "is-positive"
+      ]
+    },
+    "@qa/lib": {
+      "version": "1.0.0",
+      "source": "local",
+      "source_detail": {
+        "workspace": "packages/lib",
+        "link": "link:../lib"
+      },
+      "group": "main",
+      "dependencies": [
+        "@trpc/server",
+        "is-odd"
+      ]
+    },
+    "@trpc/server": {
+      "version": "10.45.2",
+      "source": "registry",
+      "source_detail": {
+        "registry": "https://registry.npmjs.org/",
+        "scoped_registry_npmrc": "@trpc:registry"
+      },
+      "group": "main",
+      "dependencies": []
+    },
+    "is-number": {
+      "version": "6.0.0",
+      "source": "registry",
+      "group": "main",
+      "dependencies": []
+    },
+    "is-odd": {
+      "version": "3.0.1",
+      "source": "registry",
+      "source_detail": {
+        "patched": true,
+        "patch_path": "patches/is-odd@3.0.1.patch",
+        "patch_hash": "ac77d4f1509e0329f22c156c1b5b01f56cdb857b400e9bdac23b5eed7a175219"
+      },
+      "group": "main",
+      "dependencies": [
+        "is-number"
+      ]
+    },
+    "is-positive": {
+      "version": "3.1.0",
+      "source": "registry",
+      "group": "main",
+      "dependencies": []
+    }
+  },
+  "project_metadata": {
+    "groups": [
+      "main",
+      "dev"
+    ]
+  },
+  "warnings": [
+    "Workspace importers packages/app and packages/lib are listed as local packages under root.dependencies so the flat schema covers every importer.",
+    "is-positive is a devDependency of the root importer but a production dependency of packages/app; reported once with group main.",
+    "Integrity values in pnpm-lock.yaml are well-formed placeholders (not real registry hashes); the patch hash format is unverified."
+  ]
+}
